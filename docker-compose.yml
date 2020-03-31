@@ -29,3 +29,4 @@ services:
 volumes:
   pgdata:
 # TODO clean this
+# minor wording
