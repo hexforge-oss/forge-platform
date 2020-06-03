@@ -13,3 +13,5 @@ if __name__ == "__main__":
 # off-by-one, fixed
 
 # TODO: hook up core.normalize
+
+# added --verbose flag
