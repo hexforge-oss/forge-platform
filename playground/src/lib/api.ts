@@ -7,3 +7,4 @@ api.interceptors.response.use(
   (e) => Promise.reject(e?.response?.data ?? e)
 );
 // tidy up
+// minor wording
