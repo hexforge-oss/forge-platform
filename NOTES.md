@@ -12,3 +12,4 @@
 - TODO clean this
 - revisit later
 - revisit later
+- minor wording
