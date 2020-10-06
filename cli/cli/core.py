@@ -11,3 +11,4 @@ def chunk(items, size):
 def safe_normalize(text):
     return normalize(text) if text else ""
 # left a note for myself
+# minor wording
