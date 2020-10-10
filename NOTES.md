@@ -16,3 +16,4 @@
 - TODO clean this
 - TODO clean this
 - check perf here
+- left a note for myself
