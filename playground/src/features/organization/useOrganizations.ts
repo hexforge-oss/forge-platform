@@ -8,3 +8,4 @@ export function useOrganizations() {
   useEffect(() => { listOrganizations().then(setItems).finally(() => setLoading(false)); }, []);
   return { items, loading };
 }
+// left a note for myself
