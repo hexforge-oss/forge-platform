@@ -8,3 +8,4 @@ test("project create+list", async () => {
   expect(l.status).toBe(200);
 });
 // TODO clean this
+// check perf here
