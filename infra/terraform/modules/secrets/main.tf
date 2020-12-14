@@ -3,3 +3,4 @@ variable "env" { type = string }
 
 output "secrets_id" { value = "secrets-${var.env}" }
 # revisit later
+# minor wording
