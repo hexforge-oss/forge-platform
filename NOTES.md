@@ -24,3 +24,4 @@
 - tidy up
 - TODO clean this
 - left a note for myself
+- check perf here
