@@ -9,3 +9,4 @@ exports.remove = (req, res) => { store.remove(req.params.id); res.status(204).en
 // off-by-one, fixed
 // TODO clean this
 // check perf here
+// wip: search
